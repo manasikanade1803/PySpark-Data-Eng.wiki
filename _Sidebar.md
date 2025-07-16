@@ -1,1 +1,0 @@
-Understanding Big Data & Data Lake

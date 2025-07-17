@@ -8,20 +8,18 @@
     
 *   The advent of internet started putting following data processing challenges:
     
-
-*   We started collecting variety of data: 
+    -We started collecting variety of data: 
+    
+          -Structured 
+    
+          -Semi-structured
+    
+          -Unstructured
     
 
-*   Structured 
+    -Business Started collecting high Data Volumes.
     
-*   Semi-structured
-    
-*    Unstructured
-    
-
-*   Business Started collecting high Data Volumes.
-    
-*   Need to collect and process data at high velocity.
+    -Need to collect and process data at high velocity.
     
 
 *   The new challenge is popularly known as the Big Data Problem.
@@ -34,6 +32,7 @@
     
 
   
+
 
 Scientists and Engineers came up with new approaches to solve the big data problem,
 
@@ -122,7 +121,7 @@ Hadoop supported most of the RDBMS capabilities and also supported Big data capa
 
 ### YARN - Yet Another Resource Manager:
 
-*   Hadoop CLuster Operating System 
+*   Hadoop Cluster Operating System 
     
 *   Popularly known as Hadoop cluster resource manager
     
@@ -130,9 +129,9 @@ Hadoop supported most of the RDBMS capabilities and also supported Big data capa
     
 *   RM - Resource Manager
     
-*    NM - Node Manager
+*   NM - Node Manager
     
-*    AM Application Master
+*   AM Application Master
     
 *   Installing and configuring a Hadoop cluster is as simple as installing software on your computer.
     

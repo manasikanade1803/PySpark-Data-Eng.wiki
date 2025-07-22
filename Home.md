@@ -5,10 +5,15 @@
 Notes : 
 
 [[1.Understanding Big Data & Data Lake]]
+
 [[2.Installing & Using Apache Spark]]
+
 [[3.Getting Started with Apache Spark]]
+
 [[4.Spark Execution Model & Architecture]]
+
 [[5.Spark Programming Model & Developer Exeperience]]
+
 [[6.Spark Structured API Foundation]]
 
 

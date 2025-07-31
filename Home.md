@@ -16,6 +16,6 @@
 
     [[6.Spark Structured API Foundation]]
 
-    [[8. Spark Data Sources & Sinks]]
+    [[7. Spark Data Sources & Sinks]]
 
 

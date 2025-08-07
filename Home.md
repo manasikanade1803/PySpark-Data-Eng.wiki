@@ -18,4 +18,6 @@
 
     [[7. Spark Data Sources & Sinks]]
 
+    [[8.Spark Dataframe and Dataset Transformations]]
+
 

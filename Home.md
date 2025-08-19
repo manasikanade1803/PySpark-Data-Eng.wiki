@@ -20,4 +20,6 @@
 
     [[8.Spark Dataframe and Dataset Transformations]]
 
+    [[9.Aggregations In Apache Spark]]
+
 
